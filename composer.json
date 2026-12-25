@@ -1,0 +1,25 @@
+{
+    "name": "microweber-template/damascena",
+    "description": "Damascena — a natural-cosmetics shop, standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "cosmetics",
+        "shop",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://damascena.sites.microweber.page/",
+        "target-dir": "Damascena"
+    },
+    "license": "MIT"
+}

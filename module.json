@@ -1,0 +1,11 @@
+{
+    "name": "Damascena",
+    "alias": "damascena",
+    "description": "Damascena \u2014 a natural-cosmetics shop, standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Damascena\\Providers\\DamascenaTemplateServiceProvider"
+    ],
+    "files": []
+}

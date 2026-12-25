@@ -1,0 +1,69 @@
+/* =============================================================================
+   Damascena template — design tokens (design-vars layer).
+   Ported from the legacy Damascena v3 assets/design-styles/design-styles.css
+   :root block so this standalone child matches the Big/Base design-vars pattern.
+   Contains ONLY :root custom properties (palette + typography).
+
+   Loaded by Base's master.blade.php AFTER Base's default design-vars.css (so this
+   template's identity wins) and BEFORE the saved colour scheme + live_edit.css (so
+   user / Live-Edit edits override). Primary is the Damascena warm rose-amber #f4a261.
+   ============================================================================= */
+:root {
+    --mw-font-family-sans-serif: Jost, sans-serif;
+
+    --mw-background-color: #ffffff;
+    --mw-section-background-color: #ffffff;
+    --mw-primary-color: #f4a261;
+    --mw-body-color: #000000;
+    --mw-heading-color: #000000;
+    --mw-paragraph-color: #000000;
+    --mw-link-color: #f4a261;
+    --mw-link-hover-color: #e76f51;
+    --mw-text-on-dark-background-color: #ffffff;
+
+    --mw-line-height: 1.5;
+    --mw-letter-spacing: 0;
+    --mw-font-weight: 400;
+    --mw-text-transform: none;
+    --mw-text-align: center;
+    --mw-paragraph-size: 16px;
+    --mw-heading-one: 64px;
+    --mw-heading-two: 52px;
+    --mw-heading-three: 44px;
+    --mw-heading-four: 32px;
+    --mw-heading-five: 24px;
+    --mw-heading-six: 20px;
+
+    --mw-header-background-color: #ffffff;
+    --mw-header-link-color: #000000;
+    --mw-header-link-hover-color: #f4a261;
+
+    --mw-footer-background-color: #1c1b1a;
+    --mw-footer-text-color: #cfcbc6;
+    --mw-footer-primary-color: #ffffff;
+    --mw-footer-link-color: #cfcbc6;
+    --mw-footer-hover-link-color: #f4a261;
+    --mw-footer-button-background-color: #000000;
+    --mw-footer-button-background-hover-color: #f4a261;
+    --mw-footer-button-text-color: #ffffff;
+
+    --mw-btn-border-radius: 33px;
+    --mw-btn-border-size: 2px;
+    --mw-btn-border-style: solid;
+    --mw-btn-padding-block: 15px;
+    --mw-btn-padding-inline: 24px;
+    --mw-btn-font-size: 16px;
+    --mw-btn-background-color: #f4a261;
+    --mw-btn-background-hover-color: #e76f51;
+    --mw-btn-text-color: #ffffff;
+    --mw-btn-text-hover-color: #ffffff;
+    --mw-btn-border-color: #f4a261;
+    --mw-btn-secondary-background-color: #000000;
+    --mw-btn-secondary-background-hover-color: #f4a261;
+    --mw-btn-secondary-text-color: #ffffff;
+    --mw-btn-secondary-text-hover-color: #ffffff;
+    --mw-btn-secondary-border-color: #000000;
+    --mw-btn-outline-background-hover-color: #f4a261;
+    --mw-btn-outline-text-color: #f4a261;
+    --mw-btn-outline-border-color: #f4a261;
+}
