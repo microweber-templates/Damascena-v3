@@ -16,7 +16,7 @@ description: Home
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Damascena</title>
+    {!! meta_tags_head() !!}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap">
@@ -152,11 +152,11 @@ description: Home
             <div class="row g-4">
                 <div class="col-6 col-lg-3">
                     <h4>Fast Links</h4>
-                    <module type="menu" id="damascena-footer-menu-1" template="footer"/>
+                    <module type="menu" id="damascena-footer-menu-1" template="simple"/>
                 </div>
                 <div class="col-6 col-lg-3">
                     <h4>Useful Links</h4>
-                    <module type="menu" id="damascena-footer-menu-2" template="footer"/>
+                    <module type="menu" id="damascena-footer-menu-2" template="simple"/>
                 </div>
                 <div class="col-6 col-lg-3">
                     <h4>Contacts</h4>
